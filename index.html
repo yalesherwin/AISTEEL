@@ -27,6 +27,167 @@
       text-shadow: 0 0 10px #00ffc6;
     }
 
+    h2 {
+      margin: 10px 0 20px;
+      font-size: 1.4em;
+      color: #00ffc6;
+      text-shadow: 0 0 6px rgba(0, 255, 198, 0.6);
+    }
+
+    .calculator {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(0, 255, 198, 0.2);
+      border-radius: 14px;
+      padding: 25px;
+      width: 90%;
+      max-width: 800px;
+      box-shadow: 0 0 25px rgba(0, 255, 198, 0.1);
+      margin-top: 30px;
+      backdrop-filter: blur(8px);
+    }
+
+    .calculator p {
+      margin: 4px 0 16px;
+      color: #e0f7ff;
+      font-size: 0.9em;
+      line-height: 1.6;
+    }
+
+    .input-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 15px;
+    }
+
+    .input-group {
+      flex: 1 1 200px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-bottom: 6px;
+      font-size: 0.95em;
+      color: #9ee7ff;
+    }
+
+    input[type="number"],
+    input[type="text"] {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      font-size: 1em;
+      background: #ffffff10;
+      color: #fff;
+      box-shadow: 0 0 10px #00ffc655;
+      box-sizing: border-box;
+    }
+
+    input[type="text"] {
+      width: 90%;
+      max-width: 800px;
+      margin-bottom: 30px;
+    }
+
+    input[type="text"]::placeholder,
+    input[type="number"]::placeholder {
+      color: #cccccc;
+    }
+
+    button {
+      background: linear-gradient(90deg, #00ffc6, #00aaff);
+      color: #002b36;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 24px;
+      font-size: 1em;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(0, 255, 198, 0.2);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      width: 100%;
+      margin-bottom: 18px;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px rgba(0, 255, 198, 0.3);
+    }
+
+    .results {
+      background: rgba(0, 255, 198, 0.08);
+      border: 1px solid rgba(0, 255, 198, 0.2);
+      border-radius: 10px;
+      padding: 16px;
+      color: #e6fff8;
+      font-size: 0.95em;
+      line-height: 1.6;
+      min-height: 90px;
+      box-shadow: inset 0 0 18px rgba(0, 255, 198, 0.1);
+    }
+
+    .results strong {
+      color: #00ffc6;
+    }
+
+    .warning {
+      color: #ffb347;
+      font-weight: bold;
+      margin-top: 8px;
+    }
+
+    .error {
+      color: #ff6b6b;
+      font-weight: bold;
+      margin-top: 8px;
+    }
+
+    .animation-wrapper {
+      margin-top: 25px;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 12px;
+      padding: 20px;
+      border: 1px solid rgba(0, 255, 198, 0.15);
+    }
+
+    .container-view {
+      position: relative;
+      width: 100%;
+      height: 220px;
+      border: 2px dashed rgba(0, 255, 198, 0.6);
+      border-radius: 12px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(26px, 1fr));
+      grid-auto-rows: 26px;
+      gap: 6px;
+      padding: 12px;
+      box-sizing: border-box;
+      overflow: hidden;
+      background: linear-gradient(135deg, rgba(0, 255, 198, 0.05), rgba(0, 170, 255, 0.05));
+    }
+
+    .item-box {
+      background: rgba(0, 255, 198, 0.3);
+      border: 1px solid rgba(0, 255, 198, 0.6);
+      border-radius: 6px;
+      animation: loadIn 0.6s ease forwards;
+      transform: scale(0.6);
+      opacity: 0;
+    }
+
+    .item-box:nth-child(odd) {
+      background: rgba(0, 170, 255, 0.35);
+      border-color: rgba(0, 170, 255, 0.6);
+    }
+
+    @keyframes loadIn {
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
     #chatbox {
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid rgba(255, 255, 255, 0.1);
@@ -36,7 +197,7 @@
       max-width: 800px;
       height: 500px;
       overflow-y: auto;
-      margin: 20px 0;
+      margin: 30px 0 10px;
       backdrop-filter: blur(6px);
     }
 
@@ -49,27 +210,30 @@
       color: #00ffc6;
       margin-bottom: 10px;
     }
-
-    input[type="text"] {
-      width: 90%;
-      max-width: 800px;
-      padding: 12px;
-      border-radius: 8px;
-      border: none;
-      font-size: 1em;
-      background: #ffffff10;
-      color: #fff;
-      box-shadow: 0 0 10px #00ffc655;
-      margin-bottom: 30px;
-    }
-
-    input[type="text"]::placeholder {
-      color: #cccccc;
-    }
   </style>
 </head>
 <body>
   <h1>CHINACNU 智能钢卷报价系统</h1>
+  <div class="calculator">
+    <h2>20GP 集装箱装柜助手</h2>
+    <p>请输入单件货物的体积（立方米）和重量（公斤），系统会自动计算在 20GP 集装箱（容积 33.2m³，限重 28 吨）内可装载的件数，并给出装载示意动画。</p>
+    <div class="input-row">
+      <div class="input-group">
+        <label for="volumeInput">单件体积 (m³)</label>
+        <input type="number" id="volumeInput" min="0" step="0.0001" placeholder="例如：0.45">
+      </div>
+      <div class="input-group">
+        <label for="weightInput">单件重量 (kg)</label>
+        <input type="number" id="weightInput" min="0" step="0.1" placeholder="例如：900">
+      </div>
+    </div>
+    <button id="calcBtn">计算装柜方案</button>
+    <div id="results" class="results">请填写完整数据并点击“计算装柜方案”。</div>
+    <div class="animation-wrapper">
+      <div id="containerView" class="container-view"></div>
+    </div>
+  </div>
+
   <div id="chatbox"></div>
   <input type="text" id="userInput" placeholder="请输入内容，例如：0.4mm彩涂卷 锌层20g FOB天津港">
 
@@ -108,6 +272,120 @@
         return "🤖 抱歉，服务器连接失败，请稍后再试。";
       }
     }
+
+    const VOLUME_LIMIT = 33.2;
+    const WEIGHT_LIMIT = 28000;
+    const MAX_BOXES_DISPLAY = 120;
+
+    function formatNumber(num, digits = 2) {
+      return Number(num).toLocaleString("zh-CN", {
+        minimumFractionDigits: digits,
+        maximumFractionDigits: digits
+      });
+    }
+
+    function buildAnimation(totalPieces) {
+      const containerView = document.getElementById("containerView");
+      containerView.innerHTML = "";
+      if (totalPieces <= 0) {
+        containerView.innerHTML = '<div class="warning">当前条件下无法装载，请检查输入。</div>';
+        return;
+      }
+      const boxesToRender = Math.min(totalPieces, MAX_BOXES_DISPLAY);
+      for (let i = 0; i < boxesToRender; i++) {
+        const box = document.createElement("div");
+        box.className = "item-box";
+        box.style.animationDelay = `${i * 0.04}s`;
+        containerView.appendChild(box);
+      }
+      if (totalPieces > MAX_BOXES_DISPLAY) {
+        const overlay = document.createElement("div");
+        overlay.className = "warning";
+        overlay.style.position = "absolute";
+        overlay.style.bottom = "10px";
+        overlay.style.right = "14px";
+        overlay.style.background = "rgba(0, 0, 0, 0.45)";
+        overlay.style.padding = "6px 10px";
+        overlay.style.borderRadius = "8px";
+        overlay.style.backdropFilter = "blur(4px)";
+        overlay.textContent = `动画已按比例缩放显示（共 ${totalPieces.toLocaleString()} 件）`;
+        containerView.appendChild(overlay);
+      }
+    }
+
+    function calculateLoading() {
+      const volume = parseFloat(document.getElementById("volumeInput").value);
+      const weight = parseFloat(document.getElementById("weightInput").value);
+      const results = document.getElementById("results");
+
+      if (!volume || !weight || volume <= 0 || weight <= 0) {
+        results.innerHTML = '<span class="error">请输入大于 0 的体积和重量。</span>';
+        buildAnimation(0);
+        return;
+      }
+
+      if (volume > VOLUME_LIMIT) {
+        results.innerHTML = '<span class="error">单件体积超过 20GP 集装箱容量，无法装载。</span>';
+        buildAnimation(0);
+        return;
+      }
+
+      if (weight > WEIGHT_LIMIT) {
+        results.innerHTML = '<span class="error">单件重量超过 28 吨，无法装载。</span>';
+        buildAnimation(0);
+        return;
+      }
+
+      const capacityByVolume = Math.floor(VOLUME_LIMIT / volume);
+      const capacityByWeight = Math.floor(WEIGHT_LIMIT / weight);
+      const totalPieces = Math.min(capacityByVolume, capacityByWeight);
+
+      if (totalPieces <= 0) {
+        const reason = capacityByVolume <= 0 ? "体积已满" : "重量已超";
+        results.innerHTML = `<span class="error">20GP 集装箱无法装载：${reason}。</span>`;
+        buildAnimation(0);
+        return;
+      }
+
+      const filledVolume = totalPieces * volume;
+      const filledWeight = totalPieces * weight;
+      const volumeUsage = (filledVolume / VOLUME_LIMIT) * 100;
+      const weightUsage = (filledWeight / WEIGHT_LIMIT) * 100;
+
+      let limitingFactor = "同时受体积和重量限制";
+      if (capacityByVolume < capacityByWeight) {
+        limitingFactor = "体积限制";
+      } else if (capacityByWeight < capacityByVolume) {
+        limitingFactor = "重量限制";
+      }
+
+      const warnings = [];
+      if (weightUsage >= 100 || filledWeight > WEIGHT_LIMIT) {
+        warnings.push("⚠️ 总重量已达到 28 吨上限，请勿再加货。");
+      } else if (weightUsage >= 90) {
+        warnings.push("⚠️ 总重量接近 28 吨上限，请注意安全余量。");
+      }
+
+      if (volumeUsage >= 100 || filledVolume > VOLUME_LIMIT) {
+        warnings.push("⚠️ 总体积已达到 33.2 m³ 上限，请勿再加货。");
+      } else if (volumeUsage >= 90) {
+        warnings.push("⚠️ 总体积接近 33.2 m³ 上限，请合理配载。");
+      }
+
+      results.innerHTML = `
+        <div><strong>建议装载件数：</strong>${totalPieces.toLocaleString()} 件（受 <strong>${limitingFactor}</strong>）</div>
+        <div>装载总体积：${formatNumber(filledVolume)} m³（使用率 ${formatNumber(volumeUsage)}%）</div>
+        <div>装载总重量：${formatNumber(filledWeight)} kg（使用率 ${formatNumber(weightUsage)}%）</div>
+        <div>剩余体积：${formatNumber(VOLUME_LIMIT - filledVolume)} m³｜剩余载重：${formatNumber(WEIGHT_LIMIT - filledWeight)} kg</div>
+        ${warnings.length ? `<div class="warning">${warnings.join("<br>")}</div>` : ""}
+      `;
+
+      buildAnimation(totalPieces);
+    }
+
+    document.getElementById("containerView").innerHTML = '<div class="warning">待计算：请先输入数据。</div>';
+
+    document.getElementById("calcBtn").addEventListener("click", calculateLoading);
 
     document.getElementById("userInput").addEventListener("keypress", async function(e) {
       if (e.key === "Enter") {
