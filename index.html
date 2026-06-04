@@ -1,124 +1,574 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>CHINACNU 智能钢卷报价系统</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI STEEL | PPGI, GI, PPGL Steel Coil Manufacturer in China</title>
+  <meta name="description" content="China steel coil manufacturer supplying PPGI prepainted steel coil, GI galvanized coil, PPGL galvalume coil, corrugated roofing sheet and stainless steel. Get a factory quote by WhatsApp within 24 hours." />
+  <meta name="keywords" content="PPGI steel coil, galvanized steel coil, GI coil supplier China, PPGL coil, galvalume steel coil, prepainted steel coil, corrugated roofing sheet, color coated steel coil, zinc coating Z275, RAL color steel coil" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="AI STEEL" />
+  <meta name="theme-color" content="#0b1f33" />
+  <link rel="canonical" href="https://aiquote.cnuday.com/" />
+  <link rel="alternate" hreflang="en" href="https://aiquote.cnuday.com/" />
+  <link rel="alternate" hreflang="es" href="https://aiquote.cnuday.com/#es" />
+  <link rel="alternate" hreflang="pt" href="https://aiquote.cnuday.com/#pt" />
+  <link rel="alternate" hreflang="ar" href="https://aiquote.cnuday.com/#ar" />
+  <link rel="alternate" hreflang="ru" href="https://aiquote.cnuday.com/#ru" />
+  <link rel="alternate" hreflang="fr" href="https://aiquote.cnuday.com/#fr" />
+  <link rel="alternate" hreflang="x-default" href="https://aiquote.cnuday.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AI STEEL" />
+  <meta property="og:title" content="PPGI & GI Steel Coil Manufacturer in China | AI STEEL" />
+  <meta property="og:description" content="Factory-direct PPGI, GI, PPGL and roofing sheet exports. Send product specs by WhatsApp and receive a fast quote." />
+  <meta property="og:url" content="https://aiquote.cnuday.com/" />
+  <meta property="og:image" content="https://aiquote.cnuday.com/images/steel-coil-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AI STEEL | China Steel Coil Supplier" />
+  <meta name="twitter:description" content="PPGI, GI, PPGL, galvanized roofing sheet and stainless steel coil. WhatsApp us for a 24h factory quote." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "AI STEEL",
+    "url": "https://aiquote.cnuday.com/",
+    "logo": "https://aiquote.cnuday.com/images/logo.png",
+    "description": "China steel coil manufacturer and exporter for PPGI, GI, PPGL, roofing sheets and stainless steel coil.",
+    "contactPoint": [{
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "availableLanguage": ["English", "Spanish", "Portuguese", "Arabic", "Russian", "French", "Chinese"],
+      "url": "https://wa.me/8610000000000"
+    }],
+    "sameAs": ["https://aiquote.cnuday.com/"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Steel products supplied by AI STEEL",
+    "itemListElement": [
+      {"@type":"ListItem","position":1,"name":"PPGI prepainted steel coil"},
+      {"@type":"ListItem","position":2,"name":"GI galvanized steel coil"},
+      {"@type":"ListItem","position":3,"name":"PPGL galvalume steel coil"},
+      {"@type":"ListItem","position":4,"name":"Corrugated galvanized roofing sheet"},
+      {"@type":"ListItem","position":5,"name":"Stainless steel coil"}
+    ]
+  }
+  </script>
+
   <style>
+    :root {
+      --navy: #0b1f33;
+      --navy-2: #123451;
+      --steel: #d8e2ec;
+      --muted: #668196;
+      --blue: #1378bf;
+      --orange: #ff8a1f;
+      --green: #25d366;
+      --bg: #f5f8fb;
+      --card: #ffffff;
+      --line: #dfe7ef;
+      --shadow: 0 24px 70px rgba(8, 31, 54, .15);
+      --radius: 22px;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: 'Orbitron', sans-serif;
       margin: 0;
-      padding: 0;
-      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
-      color: #ffffff;
-      display: flex;
-      flex-direction: column;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--navy);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(100% - 34px, var(--max)); margin-inline: auto; }
+    .eyebrow { color: var(--blue); font-weight: 800; letter-spacing: .16em; text-transform: uppercase; font-size: .78rem; }
+    .btn {
+      display: inline-flex;
       align-items: center;
-      justify-content: flex-start;
-      min-height: 100vh;
-      overflow-x: hidden;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 800;
+      border: 1px solid transparent;
+      transition: .2s ease;
+      cursor: pointer;
     }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 14px 26px rgba(7, 31, 51, .16); }
+    .btn-primary { background: var(--orange); color: #101820; }
+    .btn-whatsapp { background: var(--green); color: #052313; }
+    .btn-outline { border-color: rgba(255,255,255,.35); color: #fff; }
+    .section { padding: 88px 0; }
+    .section-title { max-width: 760px; margin-bottom: 34px; }
+    .section-title h2 { font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.08; margin: 10px 0 14px; }
+    .section-title p { color: var(--muted); font-size: 1.05rem; margin: 0; }
 
-    h1 {
-      margin-top: 30px;
-      font-size: 2em;
-      color: #00ffc6;
-      text-shadow: 0 0 10px #00ffc6;
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255,255,255,.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(223,231,239,.9);
     }
-
-    #chatbox {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 10px;
-      padding: 20px;
-      width: 90%;
-      max-width: 800px;
-      height: 500px;
-      overflow-y: auto;
-      margin: 20px 0;
-      backdrop-filter: blur(6px);
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 74px;
+      gap: 22px;
     }
-
-    .user {
-      color: #00aaff;
-      margin-top: 10px;
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 900; }
+    .brand-mark {
+      width: 42px; height: 42px; border-radius: 13px;
+      display: grid; place-items: center;
+      color: white; background: linear-gradient(135deg, var(--blue), var(--navy));
+      box-shadow: 0 12px 30px rgba(19,120,191,.28);
     }
+    nav ul { display: flex; gap: 22px; list-style: none; padding: 0; margin: 0; color: #34576f; font-weight: 750; }
+    nav a:hover { color: var(--blue); }
+    .nav-cta { display: flex; gap: 10px; align-items: center; }
 
-    .bot {
-      color: #00ffc6;
-      margin-bottom: 10px;
-    }
-
-    input[type="text"] {
-      width: 90%;
-      max-width: 800px;
-      padding: 12px;
-      border-radius: 8px;
-      border: none;
-      font-size: 1em;
-      background: #ffffff10;
+    .hero {
       color: #fff;
-      box-shadow: 0 0 10px #00ffc655;
-      margin-bottom: 30px;
+      background:
+        linear-gradient(90deg, rgba(8,31,54,.95) 0%, rgba(8,31,54,.82) 45%, rgba(8,31,54,.48) 100%),
+        url('images/steel-coil-hero.jpg') center/cover no-repeat,
+        radial-gradient(circle at 80% 15%, #305f85, #0b1f33 55%);
+      min-height: 720px;
+      display: grid;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
     }
+    .hero::after {
+      content: ""; position: absolute; inset: auto -10% -28% -10%; height: 280px;
+      background: var(--bg); transform: rotate(-3deg);
+    }
+    .hero-grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1.08fr .92fr; gap: 48px; align-items: center; padding: 80px 0 120px; }
+    .hero h1 { font-size: clamp(2.6rem, 6vw, 5.7rem); line-height: .95; margin: 14px 0 22px; letter-spacing: -.05em; }
+    .hero p { color: #dceaf6; font-size: 1.16rem; max-width: 720px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 40px; max-width: 690px; }
+    .stat { padding: 20px; background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.18); border-radius: 18px; backdrop-filter: blur(8px); }
+    .stat strong { font-size: 2rem; display: block; line-height: 1; color: #fff; }
+    .quote-card { background: rgba(255,255,255,.96); color: var(--navy); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); }
+    .quote-card h2 { margin: 0 0 6px; font-size: 1.55rem; }
+    .quote-card p { color: var(--muted); margin: 0 0 18px; font-size: .98rem; }
 
-    input[type="text"]::placeholder {
-      color: #cccccc;
+    .form { display: grid; gap: 12px; }
+    .form label { font-weight: 800; font-size: .86rem; color: #274c66; }
+    .form input, .form select, .form textarea {
+      width: 100%; border: 1px solid var(--line); border-radius: 13px; padding: 12px 13px;
+      font: inherit; background: #fbfdff; color: var(--navy); outline-color: var(--blue);
+    }
+    .form textarea { min-height: 108px; resize: vertical; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .small-note { color: var(--muted); font-size: .9rem; }
+
+    .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .product-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 14px 45px rgba(8,31,54,.07); }
+    .product-img { height: 210px; background: linear-gradient(135deg, #dfe8f0, #879eb2); position: relative; overflow: hidden; }
+    .product-img img { width: 100%; height: 100%; object-fit: cover; }
+    .product-img::after { content: attr(data-fallback); position: absolute; inset: 0; display: grid; place-items: center; padding: 22px; text-align: center; color: rgba(255,255,255,.82); font-weight: 900; font-size: 1.4rem; background: linear-gradient(135deg, rgba(11,31,51,.20), rgba(19,120,191,.30)); z-index: 0; }
+    .product-body { padding: 22px; }
+    .product-body h3 { margin: 0 0 8px; font-size: 1.28rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+    .tag { background: #edf5fb; color: #245571; border-radius: 999px; padding: 6px 10px; font-size: .82rem; font-weight: 800; }
+
+    .split { display: grid; grid-template-columns: .95fr 1.05fr; gap: 44px; align-items: center; }
+    .panel { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; box-shadow: 0 18px 50px rgba(8,31,54,.08); }
+    .check-list { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 12px; }
+    .check-list li { display: flex; gap: 10px; align-items: flex-start; }
+    .check-list li::before { content: "✓"; color: var(--green); font-weight: 900; }
+    .spec-table { width: 100%; border-collapse: collapse; overflow: hidden; border-radius: 16px; background: #fff; }
+    .spec-table th, .spec-table td { border-bottom: 1px solid var(--line); padding: 14px 16px; text-align: left; vertical-align: top; }
+    .spec-table th { width: 32%; color: #244d68; background: #f0f6fb; }
+
+    .markets { background: var(--navy); color: #fff; }
+    .markets .section-title p { color: #c8d8e6; }
+    .market-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .market { padding: 18px; border-radius: 18px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.13); }
+    .market strong { display: block; font-size: 1.08rem; }
+    .market span { color: #bdd1df; font-size: .92rem; }
+
+    .seo-block { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .keyword-cloud { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .keyword-cloud a { padding: 9px 12px; border-radius: 999px; background: #f1f6fa; color: #315b74; font-weight: 800; font-size: .9rem; }
+
+    .faq { display: grid; gap: 12px; }
+    details { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; }
+    summary { font-weight: 900; cursor: pointer; }
+    details p { color: var(--muted); margin-bottom: 0; }
+
+    .cta { padding: 70px 0; background: linear-gradient(135deg, var(--blue), var(--navy)); color: #fff; }
+    .cta-inner { display: flex; justify-content: space-between; gap: 24px; align-items: center; }
+    .cta h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.3rem); line-height: 1.05; }
+    .cta p { color: #d5e5f1; margin: 12px 0 0; }
+
+    footer { background: #071523; color: #c5d6e3; padding: 44px 0; }
+    .footer-grid { display: grid; grid-template-columns: 1.2fr repeat(3, 1fr); gap: 28px; }
+    footer h3, footer h4 { color: #fff; margin-top: 0; }
+    footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    footer a:hover { color: #fff; }
+    .floating-whatsapp { position: fixed; right: 18px; bottom: 18px; z-index: 40; box-shadow: 0 14px 36px rgba(37,211,102,.35); }
+
+    @media (max-width: 950px) {
+      nav ul { display: none; }
+      .hero-grid, .split, .cta-inner { grid-template-columns: 1fr; display: grid; }
+      .product-grid { grid-template-columns: repeat(2, 1fr); }
+      .market-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 640px) {
+      .nav { min-height: 66px; }
+      .nav-cta .btn-outline { display: none; }
+      .hero { min-height: auto; }
+      .hero-grid { padding: 56px 0 94px; }
+      .stats, .product-grid, .market-grid, .form-row, .footer-grid { grid-template-columns: 1fr; }
+      .section { padding: 62px 0; }
+      .quote-card { padding: 22px; }
+      .cta-inner { text-align: left; }
+      .floating-whatsapp { left: 18px; right: 18px; }
     }
   </style>
 </head>
 <body>
-  <h1>CHINACNU 智能钢卷报价系统</h1>
-  <div id="chatbox"></div>
-  <input type="text" id="userInput" placeholder="请输入内容，例如：0.4mm彩涂卷 锌层20g FOB天津港">
+  <header>
+    <div class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="AI STEEL home">
+        <span class="brand-mark">AI</span>
+        <span>AI STEEL<br><small>China Steel Export</small></span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#factory">Factory</a></li>
+          <li><a href="#markets">Markets</a></li>
+          <li><a href="#seo-products">Steel Keywords</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-outline" style="color:var(--navy);border-color:var(--line)" href="mailto:sales@aiquote.cnuday.com">Email</a>
+        <a class="btn btn-whatsapp whatsapp-link" href="https://wa.me/8610000000000" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Factory direct steel coil supplier in China</span>
+          <h1>PPGI, GI & PPGL steel coils for global buyers.</h1>
+          <p>AI STEEL supplies prepainted steel coil, galvanized steel coil, galvalume coil, corrugated roofing sheet and stainless steel coil for construction, roofing, appliance and trading companies. Send your specification and destination port — our export team replies with a clear factory quotation within 24 hours.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#quote">Get 24h Factory Quote →</a>
+            <a class="btn btn-whatsapp whatsapp-link" href="https://wa.me/8610000000000" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+          <div class="stats" aria-label="Company highlights">
+            <div class="stat"><strong>24h</strong><span>quotation response</span></div>
+            <div class="stat"><strong>Z40-Z275</strong><span>zinc coating options</span></div>
+            <div class="stat"><strong>RAL</strong><span>custom color service</span></div>
+          </div>
+        </div>
+        <aside class="quote-card" id="quote" aria-label="Fast quote form">
+          <h2>Request a steel price</h2>
+          <p>Complete the form. It opens WhatsApp with your product details so you can send the inquiry immediately.</p>
+          <form class="form" id="quoteForm">
+            <div class="form-row">
+              <div>
+                <label for="product">Product</label>
+                <select id="product" name="product">
+                  <option>PPGI prepainted steel coil</option>
+                  <option>GI galvanized steel coil</option>
+                  <option>PPGL galvalume steel coil</option>
+                  <option>Corrugated roofing sheet</option>
+                  <option>Stainless steel coil</option>
+                </select>
+              </div>
+              <div>
+                <label for="quantity">Quantity</label>
+                <input id="quantity" name="quantity" type="text" placeholder="e.g. 100 tons" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="thickness">Thickness / Width</label>
+                <input id="thickness" name="thickness" type="text" placeholder="0.35mm x 1200mm" />
+              </div>
+              <div>
+                <label for="coating">Coating / Color</label>
+                <input id="coating" name="coating" type="text" placeholder="Z120, AZ150, RAL 9002" />
+              </div>
+            </div>
+            <div>
+              <label for="destination">Destination port / Country</label>
+              <input id="destination" name="destination" type="text" placeholder="Lagos, Nigeria / Callao, Peru" />
+            </div>
+            <div>
+              <label for="message">Other requirements</label>
+              <textarea id="message" name="message" placeholder="Standard, spangle, coil ID, payment term, packing, delivery time..."></textarea>
+            </div>
+            <button class="btn btn-whatsapp" type="submit">Send inquiry on WhatsApp</button>
+            <span class="small-note">Prefer email? Send specifications to <a href="mailto:sales@aiquote.cnuday.com">sales@aiquote.cnuday.com</a>.</span>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">01 Products</span>
+          <h2>Export-ready steel products buyers search for every day.</h2>
+          <p>Replace the placeholder photos in the <strong>images</strong> folder with your own factory, coil, package and loading pictures. Product text is written for international SEO and inquiry conversion.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" id="ppgi-steel-coil">
+            <div class="product-img" data-fallback="Upload images/ppgi-steel-coil.jpg"><img src="images/ppgi-steel-coil.jpg" alt="PPGI prepainted steel coil China manufacturer RAL color coated coil" onerror="this.style.display='none'"></div>
+            <div class="product-body">
+              <h3>PPGI Prepainted Steel Coil</h3>
+              <p>Color coated galvanized steel coil for roofing, wall cladding, sandwich panel and appliances. PE, SMP, HDP and PVDF paint systems available.</p>
+              <div class="tags"><span class="tag">0.13-1.5mm</span><span class="tag">RAL colors</span><span class="tag">Gloss 20%-80%</span></div>
+              <a class="btn btn-primary" href="#quote">Quote PPGI</a>
+            </div>
+          </article>
+          <article class="product-card" id="gi-galvanized-steel-coil">
+            <div class="product-img" data-fallback="Upload images/gi-galvanized-coil.jpg"><img src="images/gi-galvanized-coil.jpg" alt="GI galvanized steel coil supplier China zinc coating Z40 Z275" onerror="this.style.display='none'"></div>
+            <div class="product-body">
+              <h3>GI Galvanized Steel Coil</h3>
+              <p>Hot-dip galvanized coil with regular, mini, zero or large spangle for construction, ducting, profiles, roofing sheet and fabrication.</p>
+              <div class="tags"><span class="tag">Z40-Z275</span><span class="tag">SGCC / DX51D</span><span class="tag">Zero spangle</span></div>
+              <a class="btn btn-primary" href="#quote">Quote GI</a>
+            </div>
+          </article>
+          <article class="product-card" id="ppgl-galvalume-steel-coil">
+            <div class="product-img" data-fallback="Upload images/ppgl-galvalume-coil.jpg"><img src="images/ppgl-galvalume-coil.jpg" alt="PPGL galvalume steel coil Aluzinc AZ150 supplier for roofing" onerror="this.style.display='none'"></div>
+            <div class="product-body">
+              <h3>PPGL / Galvalume Coil</h3>
+              <p>Aluminum-zinc coated galvalume and prepainted galvalume coil for durable roofing projects in coastal and high-humidity markets.</p>
+              <div class="tags"><span class="tag">AZ70-AZ150</span><span class="tag">AFP optional</span><span class="tag">JIS G3321</span></div>
+              <a class="btn btn-primary" href="#quote">Quote PPGL</a>
+            </div>
+          </article>
+          <article class="product-card" id="corrugated-roofing-sheet">
+            <div class="product-img" data-fallback="Upload images/corrugated-roofing-sheet.jpg"><img src="images/corrugated-roofing-sheet.jpg" alt="corrugated galvanized roofing sheet and color coated roof sheet supplier" onerror="this.style.display='none'"></div>
+            <div class="product-body">
+              <h3>Corrugated Roofing Sheet</h3>
+              <p>Roofing sheet made from GI, GL, PPGI or PPGL coils. Corrugated, trapezoidal, IBR and tile profiles can be produced by order.</p>
+              <div class="tags"><span class="tag">Custom length</span><span class="tag">IBR / wave</span><span class="tag">Export packing</span></div>
+              <a class="btn btn-primary" href="#quote">Quote Roofing Sheet</a>
+            </div>
+          </article>
+          <article class="product-card" id="stainless-steel-coil">
+            <div class="product-img" data-fallback="Upload images/stainless-steel-coil.jpg"><img src="images/stainless-steel-coil.jpg" alt="stainless steel coil 201 304 316 supplier China" onerror="this.style.display='none'"></div>
+            <div class="product-body">
+              <h3>Stainless Steel Coil</h3>
+              <p>201, 304, 316 and 430 stainless steel coil for decoration, kitchenware, fabrication and industrial use. Surface finish by request.</p>
+              <div class="tags"><span class="tag">201 / 304 / 316</span><span class="tag">2B / BA / HL</span><span class="tag">Slitting</span></div>
+              <a class="btn btn-primary" href="#quote">Quote Stainless</a>
+            </div>
+          </article>
+          <article class="product-card" id="steel-service">
+            <div class="product-img" data-fallback="Upload images/steel-loading.jpg"><img src="images/steel-loading.jpg" alt="steel coil export packing container loading China factory" onerror="this.style.display='none'"></div>
+            <div class="product-body">
+              <h3>Cutting, Slitting & Export Packing</h3>
+              <p>Slitting, cutting, protective film, seaworthy packing, container loading photos and third-party inspection support before shipment.</p>
+              <div class="tags"><span class="tag">MOQ by product</span><span class="tag">FOB / CIF</span><span class="tag">Inspection</span></div>
+              <a class="btn btn-primary" href="#quote">Ask Service</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="factory">
+      <div class="container split">
+        <div class="panel">
+          <span class="eyebrow">02 Factory capability</span>
+          <h2>Clear specifications, stable supply and practical export support.</h2>
+          <p>International customers need more than a low steel price. They need the right grade, coating weight, color, package, shipment schedule and documents. This page is structured to help search engines understand your steel products and to help buyers contact you quickly.</p>
+          <ul class="check-list">
+            <li>Common standards: ASTM, JIS, EN, GB and customer technical datasheets.</li>
+            <li>Payment and trade terms: FOB, CFR, CIF, LC and TT can be discussed by order.</li>
+            <li>Documents: commercial invoice, packing list, bill of lading, certificate of origin and quality certificate.</li>
+            <li>Quality control: pre-production sample, production inspection and final loading photos.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <table class="spec-table" aria-label="Steel coil specification table">
+            <tbody>
+              <tr><th>Products</th><td>PPGI, GI, PPGL, GL, roofing sheet, stainless steel coil</td></tr>
+              <tr><th>Thickness</th><td>Common range 0.13-3.0mm; special sizes by negotiation</td></tr>
+              <tr><th>Width</th><td>600-1500mm coil width; slit coil available</td></tr>
+              <tr><th>Coating</th><td>Z40-Z275 galvanized; AZ70-AZ150 galvalume; PE / HDP / PVDF paint</td></tr>
+              <tr><th>Color</th><td>RAL color card, printed pattern, matte, high gloss or customized sample</td></tr>
+              <tr><th>Usage</th><td>Roofing, wall panels, appliances, HVAC, doors, decoration and fabrication</td></tr>
+              <tr><th>Lead time</th><td>Usually 15-35 days after deposit depending on specification and quantity</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section markets" id="markets">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">03 Global markets</span>
+          <h2>Built for buyers searching in many countries.</h2>
+          <p>The website includes multilingual phrases and country-focused keywords so customers can find PPGI, GI and PPGL products from search engines and contact you by WhatsApp.</p>
+        </div>
+        <div class="market-grid">
+          <div class="market" id="es"><strong>Spanish markets</strong><span>bobina galvanizada, bobina prepintada, lámina para techo, cotización por WhatsApp</span></div>
+          <div class="market" id="pt"><strong>Portuguese markets</strong><span>bobina galvanizada, aço pré-pintado, telha metálica, fornecedor da China</span></div>
+          <div class="market" id="ar"><strong>Arabic markets</strong><span>لفائف فولاذ مجلفن، لفائف مطلية بالألوان، صفائح تسقيف، سعر المصنع</span></div>
+          <div class="market" id="ru"><strong>Russian markets</strong><span>оцинкованный рулон, рулон с полимерным покрытием, поставщик стали</span></div>
+          <div class="market"><strong>Africa</strong><span>Nigeria, Ghana, Kenya, Tanzania, South Africa, Morocco, Algeria and Egypt</span></div>
+          <div class="market"><strong>Latin America</strong><span>Peru, Chile, Colombia, Mexico, Argentina, Brazil and Caribbean ports</span></div>
+          <div class="market"><strong>Middle East</strong><span>UAE, Saudi Arabia, Iraq, Jordan, Oman, Qatar and Kuwait steel importers</span></div>
+          <div class="market"><strong>Southeast Asia</strong><span>Philippines, Thailand, Vietnam, Indonesia, Malaysia and Myanmar buyers</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section seo-block" id="seo-products">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">04 SEO product search terms</span>
+          <h2>Search-friendly product pages in one lightweight website.</h2>
+          <p>These keyword anchors help Google understand your steel catalogue. Later you can expand each product into a separate page for even stronger SEO.</p>
+        </div>
+        <div class="keyword-cloud" aria-label="Steel product keyword links">
+          <a href="#ppgi-steel-coil">PPGI steel coil manufacturer China</a>
+          <a href="#gi-galvanized-steel-coil">GI galvanized steel coil supplier</a>
+          <a href="#ppgl-galvalume-steel-coil">PPGL galvalume coil AZ150</a>
+          <a href="#corrugated-roofing-sheet">corrugated galvanized roofing sheet</a>
+          <a href="#stainless-steel-coil">stainless steel coil 304 316</a>
+          <a href="#quote">prepainted steel coil price</a>
+          <a href="#quote">color coated steel coil RAL</a>
+          <a href="#quote">zinc coating Z120 Z275 coil</a>
+          <a href="#quote">FOB China steel coil quote</a>
+          <a href="#quote">roofing sheet supplier WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">05 FAQ</span>
+          <h2>Answers that help customers send complete inquiries.</h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>What information do you need for a steel coil quotation?</summary>
+            <p>Please send product name, grade, thickness, width, zinc/aluzinc coating, paint type, RAL color, coil weight, quantity, destination port and any packing or inspection requirements.</p>
+          </details>
+          <details>
+            <summary>Can I use my own logo and package?</summary>
+            <p>Yes. OEM labels, coil marks, package labels and customized waterproof packing can be discussed before order confirmation.</p>
+          </details>
+          <details>
+            <summary>Do you support third-party inspection?</summary>
+            <p>Yes. SGS, BV, Intertek or customer-appointed inspection can be arranged. We can provide production photos, test reports and loading photos.</p>
+          </details>
+          <details>
+            <summary>How can I contact sales quickly?</summary>
+            <p>Click any WhatsApp button, send the inquiry form, or email sales@aiquote.cnuday.com. Replace the WhatsApp number and email in this HTML file with your real contact details.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner">
+        <div>
+          <span class="eyebrow" style="color:#ffcf9d">Next step</span>
+          <h2>One message. One clear steel quotation.</h2>
+          <p>PPGI · GI · PPGL · roofing sheet · stainless steel coil · factory direct export support</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#quote">Send product specs</a>
+          <a class="btn btn-whatsapp whatsapp-link" href="https://wa.me/8610000000000" target="_blank" rel="noopener">WhatsApp now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h3>AI STEEL</h3>
+        <p>China steel coil manufacturer and exporter. Replace this company profile with your real factory name, address, certificates and photos for stronger trust and SEO.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#ppgi-steel-coil">PPGI coil</a></li>
+          <li><a href="#gi-galvanized-steel-coil">GI coil</a></li>
+          <li><a href="#ppgl-galvalume-steel-coil">PPGL coil</a></li>
+          <li><a href="#corrugated-roofing-sheet">Roofing sheet</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a class="whatsapp-link" href="https://wa.me/8610000000000" target="_blank" rel="noopener">WhatsApp: +86 100 0000 0000</a></li>
+          <li><a href="mailto:sales@aiquote.cnuday.com">sales@aiquote.cnuday.com</a></li>
+          <li>Qingdao / Shandong, China</li>
+        </ul>
+      </div>
+      <div>
+        <h4>SEO Languages</h4>
+        <ul>
+          <li>English steel coil supplier</li>
+          <li>Proveedor de bobinas de acero</li>
+          <li>Fornecedor de aço galvanizado</li>
+          <li>مورد لفائف الصلب</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <a class="btn btn-whatsapp floating-whatsapp whatsapp-link" href="https://wa.me/8610000000000" target="_blank" rel="noopener">WhatsApp Quote</a>
 
   <script>
-    function addMessage(role, text) {
-      const chatbox = document.getElementById("chatbox");
-      const msg = document.createElement("div");
-      msg.className = role;
-      msg.innerHTML = `<strong>${role === 'user' ? '客户' : '西恩'}:</strong> ${text}`;
-      chatbox.appendChild(msg);
-      chatbox.scrollTop = chatbox.scrollHeight;
-    }
+    // EDIT THESE TWO VALUES: replace with your real WhatsApp number and sales email.
+    const WHATSAPP_NUMBER = "8610000000000";
+    const SALES_EMAIL = "sales@aiquote.cnuday.com";
 
-    async function askGPT(text) {
-      try {
-        const res = await fetch("https://steel-gpt-proxy.onrender.com/chat", {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify({
-            model: "gpt-3.5-turbo",
-            messages: [
-              {
-                role: "system",
-                content: "You are a professional steel export assistant. You can fluently reply in Arabic, Spanish, Portuguese, Russian, and Chinese depending on the user's input language. Provide accurate, friendly, and concise answers about steel coil prices, export ports, zinc coating, delivery time, and business greetings. If the user asks your name, say: 'My name is Xien. I am an intelligent assistant from the planet CHINACNU.'"
-              },
-              { role: "user", content: text }
-            ]
-          })
-        });
-        const data = await res.json();
-        if (!data.choices || !data.choices[0]) return "🤖 系统暂时无法响应，请稍后再试。";
-        return data.choices[0].message.content;
-      } catch (e) {
-        return "🤖 抱歉，服务器连接失败，请稍后再试。";
-      }
-    }
+    document.querySelectorAll('.whatsapp-link').forEach((link) => {
+      link.href = `https://wa.me/${WHATSAPP_NUMBER}`;
+    });
 
-    document.getElementById("userInput").addEventListener("keypress", async function(e) {
-      if (e.key === "Enter") {
-        const input = this.value.trim();
-        if (!input) return;
-        addMessage("user", input);
-        this.value = "";
+    document.querySelectorAll('a[href^="mailto:"]').forEach((link) => {
+      link.href = `mailto:${SALES_EMAIL}`;
+      link.textContent = link.textContent.includes('@') ? SALES_EMAIL : link.textContent;
+    });
 
-        const gptAnswer = await askGPT(input);
-        addMessage("bot", gptAnswer);
-      }
+    document.getElementById('quoteForm').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const form = new FormData(event.currentTarget);
+      const message = [
+        'Hello AI STEEL, I need a steel quotation.',
+        `Product: ${form.get('product')}`,
+        `Quantity: ${form.get('quantity') || 'Please advise'}`,
+        `Thickness / Width: ${form.get('thickness') || 'Please advise'}`,
+        `Coating / Color: ${form.get('coating') || 'Please advise'}`,
+        `Destination: ${form.get('destination') || 'Please advise'}`,
+        `Other requirements: ${form.get('message') || 'None'}`
+      ].join('\n');
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
     });
   </script>
 </body>
